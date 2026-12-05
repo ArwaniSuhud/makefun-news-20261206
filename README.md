@@ -1,6 +1,8 @@
 # The Sunday Edition — Today's News in One Image
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/competitions/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/ArwaniSuhud/makefun-news-20261206/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/ArwaniSuhud/makefun-news-20261206/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
 
 A single-page newspaper front page (1024×1024 PNG) summing up world news for **Sunday, 6 December 2026** — built for the [make.fun bounty "Today's News in One Image"](https://make.fun/competitions/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1).
 
@@ -14,7 +16,7 @@ Lead story: **Bitcoin in freefall** — BTC crashed to $41,679 on Coinbase, its 
 python3 main.py            # writes entry.png to $MAKEFUN_OUTPUT_DIR or /output
 ```
 
-No network needed — all facts are embedded in `main.py`. Requires Python 3 + Pillow.
+No network needed — all facts are embedded in `main.py`. Requires Python 3 standard library only (no third-party packages).
 
 ## License
 
